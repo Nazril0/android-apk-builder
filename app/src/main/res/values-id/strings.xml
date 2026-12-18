@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BEATFLOW</string>
+    <string name="tagline">FEEL THE RHYTHM.</string>
+
+    <string name="action_play">MAIN</string>
+    <string name="nav_library">PUSTAKA</string>
+    <string name="nav_editor">EDITOR</string>
+    <string name="nav_records">REKOR</string>
+    <string name="nav_settings">PENGATURAN</string>
+    <string name="home_no_song">Pilih lagu dari pustaka lokal untuk mulai</string>
+
+    <string name="library_title">PUSTAKA MUSIK</string>
+    <string name="library_scan">PINDAI PERANGKAT</string>
+    <string name="library_pick_file">TAMBAH FILE</string>
+    <string name="library_pick_folder">TAMBAH FOLDER</string>
+    <string name="library_search_hint">Cari judul atau artis...</string>
+    <string name="library_empty">Belum ada lagu lokal.\nGunakan TAMBAH FILE, TAMBAH FOLDER, atau PINDAI PERANGKAT (MP3, WAV, FLAC, M4A).</string>
+    <string name="library_analyze">ANALISIS</string>
+    <string name="library_analyzing">Menganalisis audio…</string>
+    <string name="library_cancel">BATAL</string>
+    <string name="library_sort_title">Judul</string>
+    <string name="library_sort_artist">Artis</string>
+    <string name="library_sort_duration">Durasi</string>
+    <string name="library_sort_recent">Terbaru</string>
+    <string name="status_pending">Belum Dianalisis</string>
+    <string name="status_analyzing">Menganalisis…</string>
+    <string name="status_ai_ready">Beatmap AI Siap</string>
+    <string name="status_dsp_ready">Beatmap DSP Siap</string>
+    <string name="status_edited">Sudah Diedit</string>
+    <string name="status_error">Gagal Analisis</string>
+
+    <string name="config_title">PENGATURAN LAGU</string>
+    <string name="config_lanes">JALUR</string>
+    <string name="config_lanes_4">4 JALUR</string>
+    <string name="config_lanes_5">5 JALUR</string>
+    <string name="config_difficulty">TINGKAT KESULITAN</string>
+    <string name="config_speed">KECEPATAN</string>
+    <string name="config_start">MULAI LAGU</string>
+    <string name="config_edit">EDIT CHART</string>
+
+    <string name="gameplay_pause">JEDA</string>
+    <string name="gameplay_resume">LANJUT</string>
+    <string name="gameplay_restart">ULANGI</string>
+    <string name="gameplay_quit">KELUAR KE MENU</string>
+    <string name="gameplay_score">SKOR</string>
+    <string name="gameplay_accuracy">AKURASI</string>
+    <string name="gameplay_combo">COMBO</string>
+
+    <string name="results_title">LAGU SELESAI</string>
+    <string name="results_full_combo">FULL COMBO</string>
+    <string name="results_new_record">REKOR BARU</string>
+    <string name="results_max_combo">COMBO MAKS</string>
+    <string name="results_retry">MAIN LAGI</string>
+    <string name="results_library">PUSTAKA</string>
+    <string name="results_home">BERANDA</string>
+
+    <string name="editor_title">EDITOR BEATMAP</string>
+    <string name="editor_save">SIMPAN</string>
+    <string name="editor_undo">URUNG</string>
+    <string name="editor_play">PUTAR</string>
+    <string name="editor_pause">JEDA</string>
+    <string name="editor_mode_tap">PASANG</string>
+    <string name="editor_mode_delete">HAPUS</string>
+    <string name="editor_mode_shift">GESER</string>
+    <string name="editor_saved">Beatmap tersimpan secara lokal.</string>
+
+    <string name="records_title">REKOR PRIBADI</string>
+    <string name="records_empty">Belum ada rekor tersimpan.\nSelesaikan lagu untuk mencatat skor dan Full Combo.</string>
+
+    <string name="settings_title">PENGATURAN</string>
+    <string name="settings_audio">AUDIO</string>
+    <string name="settings_master_vol">Volume Utama</string>
+    <string name="settings_music_vol">Volume Musik</string>
+    <string name="settings_sfx_vol">Volume Efek</string>
+    <string name="settings_visuals">VISUAL &amp; EFEK</string>
+    <string name="settings_hit_fx">Efek Hit &amp; Partikel</string>
+    <string name="settings_lane_fx">Pencahayaan Jalur</string>
+    <string name="settings_bg_fx">Latar Reaktif</string>
+    <string name="settings_note_size">Ukuran Not</string>
+    <string name="settings_sync">SINKRONISASI</string>
+    <string name="settings_audio_offset">Offset Audio</string>
+    <string name="settings_input_cal">Kalibrasi Input</string>
+    <string name="settings_perf">Mode Performa</string>
+    <string name="settings_lang">Bahasa</string>
+    <string name="settings_model">MODEL AI (BEAT THIS! ONNX)</string>
+    <string name="settings_import_model">IMPOR MODEL ONNX</string>
+</resources>
