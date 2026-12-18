@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer neon diamond frame -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,18 L90,54 L54,90 L18,54 Z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#00E5FF" />
+    <!-- Inner subtle violet frame -->
+    <path
+        android:fillColor="#1A00E5FF"
+        android:pathData="M54,26 L82,54 L54,82 L26,54 Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#8B5CF6" />
+    <!-- Stylized rhythm waveform bars -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M37,48 L41,48 L41,60 L37,60 Z" />
+    <path
+        android:fillColor="#8B5CF6"
+        android:pathData="M44.5,40 L48.5,40 L48.5,68 L44.5,68 Z" />
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M52,32 L56,32 L56,76 L52,76 Z" />
+    <path
+        android:fillColor="#E040FB"
+        android:pathData="M59.5,42 L63.5,42 L63.5,66 L59.5,66 Z" />
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M67,49 L71,49 L71,59 L67,59 Z" />
+</vector>
