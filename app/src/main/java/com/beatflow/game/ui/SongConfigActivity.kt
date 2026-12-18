@@ -105,9 +105,10 @@ class SongConfigActivity : AppCompatActivity() {
                 text = diff.displayName
                 textSize = 11f
                 isAllCaps = true
+                val marginPx = UiHelpers.dpToPx(this, 4f).toInt()
                 layoutParams = LinearLayout.LayoutParams(0, UiHelpers.dpToPx(this, 44f).toInt(), 1f).apply {
-                    marginEnd = UiHelpers.dpToPx(this@apply, 4f).toInt()
-                    marginStart = UiHelpers.dpToPx(this@apply, 4f).toInt()
+                    marginEnd = marginPx
+                    marginStart = marginPx
                 }
                 setOnClickListener { setDifficulty(diff) }
             }
@@ -126,9 +127,10 @@ class SongConfigActivity : AppCompatActivity() {
                 text = "${spd.label}\n${String.format("%.2fx", spd.multiplier)}"
                 textSize = 11f
                 isAllCaps = false
+                val marginPx = UiHelpers.dpToPx(this, 4f).toInt()
                 layoutParams = LinearLayout.LayoutParams(0, UiHelpers.dpToPx(this, 50f).toInt(), 1f).apply {
-                    marginEnd = UiHelpers.dpToPx(this@apply, 4f).toInt()
-                    marginStart = UiHelpers.dpToPx(this@apply, 4f).toInt()
+                    marginEnd = marginPx
+                    marginStart = marginPx
                 }
                 setOnClickListener { setSpeed(spd) }
             }
